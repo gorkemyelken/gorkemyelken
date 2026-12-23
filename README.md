@@ -1,8 +1,10 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/gorkemyelken"><img src="./linkedin.svg" height="62" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/gorkemyelken"><img src="./linkedin.svg" height="54" alt="LinkedIn" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="mailto:gorkemyelken@gmail.com"><img src="./gmail.svg" height="62" alt="Email" /></a>
+<a href="mailto:gorkemyelken@gmail.com"><img src="./gmail.svg" height="54" alt="Email" /></a>
+&nbsp;&nbsp;
+<a href="https://gorkemyelken.github.io/"><img src="./website.svg" height="54" alt="Website" /></a>
 
 <br /><br />
 
