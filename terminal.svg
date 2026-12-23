@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 312" width="860" height="312" role="img" aria-label="Terminal: who I am and my stack">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.5" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#f778ba"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="4"/></filter>
+    <clipPath id="l0"><rect x="0" y="62" height="30" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.03571;0.08571;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l1"><rect x="0" y="92" height="30" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.10714;0.11071;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="0" y="132" height="30" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.17857;0.23571;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="0" y="162" height="30" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.25714;0.26071;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="0" y="192" height="30" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.27143;0.275;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="0" y="222" height="30" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.28571;0.28929;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l6"><rect x="0" y="262" height="34" width="0"><animate attributeName="width" values="0;0;860;860;0" keyTimes="0;0.35714;0.36071;0.97;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="310" rx="14" fill="url(#win)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="310" rx="14" fill="none" stroke="url(#beam)" stroke-width="6" stroke-linecap="round" stroke-dasharray="220 2092" filter="url(#blur)" opacity="0.8">
+    <animate attributeName="stroke-dashoffset" values="0;-2312" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="1" width="858" height="310" rx="14" fill="none" stroke="url(#beam)" stroke-width="2" stroke-linecap="round" stroke-dasharray="220 2092">
+    <animate attributeName="stroke-dashoffset" values="0;-2312" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M2 44 H858" stroke="#30363d"/>
+  <circle cx="28" cy="23" r="6.5" fill="#ff5f56"/>
+  <circle cx="50" cy="23" r="6.5" fill="#ffbd2e"/>
+  <circle cx="72" cy="23" r="6.5" fill="#27c93f"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#8b949e">gorkem@github: ~</text>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="17">
+    <text x="28" y="83" clip-path="url(#l0)"><tspan fill="#7ee787">➜</tspan><tspan fill="#58a6ff" dx="10">~</tspan><tspan fill="#e6edf3" dx="10">whoami</tspan></text>
+    <text x="28" y="113" fill="#c9d1d9" clip-path="url(#l1)">Görkem Yelken · Software Engineer @ TÜBİTAK · Ankara, Türkiye</text>
+
+    <text x="28" y="153" clip-path="url(#l2)"><tspan fill="#7ee787">➜</tspan><tspan fill="#58a6ff" dx="10">~</tspan><tspan fill="#e6edf3" dx="10">cat stack.yml</tspan></text>
+    <text x="28" y="183" clip-path="url(#l3)"><tspan fill="#f778ba">backend:</tspan><tspan x="136" fill="#a5d6ff">Java · Spring Boot · Hibernate · JPA · JUnit</tspan></text>
+    <text x="28" y="213" clip-path="url(#l4)"><tspan fill="#f778ba">frontend:</tspan><tspan x="136" fill="#a5d6ff">Angular · React · JavaScript</tspan></text>
+    <text x="28" y="243" clip-path="url(#l5)"><tspan fill="#f778ba">data:</tspan><tspan x="136" fill="#a5d6ff">Oracle · PostgreSQL · MySQL · Elasticsearch</tspan></text>
+
+    <g clip-path="url(#l6)">
+      <text x="28" y="285"><tspan fill="#7ee787">➜</tspan><tspan fill="#58a6ff" dx="10">~</tspan></text>
+      <rect x="76" y="270" width="10" height="19" fill="#e6edf3">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>

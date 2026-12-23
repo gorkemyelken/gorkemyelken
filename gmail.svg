@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 76" width="320" height="76" role="img" aria-label="Email">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f778ba"/>
+      <stop offset="1" stop-color="#ffb86b"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="pill"><rect x="1.5" y="1.5" width="317" height="73" rx="36.5"/></clipPath>
+  </defs>
+  <rect x="1.5" y="1.5" width="317" height="73" rx="36.5" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <g clip-path="url(#pill)">
+    <rect x="-140" y="0" width="110" height="76" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-140;-140;420" keyTimes="0;0.6;1" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1.5" y="1.5" width="317" height="73" rx="36.5" fill="none" stroke="url(#beam)" stroke-width="5" stroke-linecap="round" stroke-dasharray="110 601.3" filter="url(#blur)" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="0;-711.3" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1.5" y="1.5" width="317" height="73" rx="36.5" fill="none" stroke="url(#beam)" stroke-width="2" stroke-linecap="round" stroke-dasharray="110 601.3">
+    <animate attributeName="stroke-dashoffset" values="0;-711.3" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="22" y="16" width="44" height="44" rx="11" fill="#ea4335"/>
+  <path d="M31 30 h26 v17 h-26 z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M31 31 l13 10 l13 -10" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="88" y="35" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Email</text>
+  <text x="88" y="55" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#8b949e">gorkemyelken@gmail.com</text>
+  <path d="M286 31 l7 7 l-7 7" fill="none" stroke="#f778ba" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.6s" repeatCount="indefinite"/>
+  </path>
+</svg>
